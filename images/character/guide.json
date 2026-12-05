@@ -1,0 +1,1 @@
+{"textures":[{"image":"guide.png","format":"RGBA8888","size":{"w":640,"h":360},"scale":1,"frames":[{"filename":"guide","rotated":false,"trimmed":false,"sourceSize":{"w":640,"h":360},"spriteSourceSize":{"x":0,"y":0,"w":640,"h":360},"frame":{"x":0,"y":0,"w":640,"h":360}}]}],"meta":{"app":"https://www.codeandweb.com/texturepacker","version":"3.0","smartupdate":""}}
